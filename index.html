@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictive Maintenance System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Predictive Maintenance System</h1>
+        <p>Enter the parameters below to predict equipment failure risk.</p>
+
+        <div class="form">
+            <label>Temperature: <input type="number" id="temperature" required></label>
+            <label>Pressure: <input type="number" id="pressure" required></label>
+            <label>Vibration: <input type="number" id="vibration" required></label>
+            <label>Humidity: <input type="number" id="humidity" required></label>
+            <label>Equipment (1 or 2): <input type="number" id="equipment" required></label>
+            <label>Location (1 or 2): <input type="number" id="location" required></label>
+
+            <button onclick="predict()">Predict</button>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

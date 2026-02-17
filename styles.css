@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('aaa.jpg') no-repeat center center/cover;
+    color: #ECF0F1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease-in-out;
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.form label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 180px;
+    text-align: center;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #27AE60;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2ECC71;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating animation for small objects */
+.floating {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: floatAnimation 6s infinite ease-in-out alternate;
+}
+
+@keyframes floatAnimation {
+    from { transform: translateY(0px) rotate(0deg); }
+    to { transform: translateY(-30px) rotate(360deg); }
+}
+
+.floating:nth-child(1) { top: 10%; left: 20%; animation-duration: 4s; }
+.floating:nth-child(2) { top: 50%; left: 70%; animation-duration: 5s; }
+.floating:nth-child(3) { top: 80%; left: 40%; animation-duration: 6s; }
